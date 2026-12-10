@@ -1,0 +1,20 @@
+# Netlify settings for the Crust Culture website.
+# This is a plain HTML site. The only build step is netlify-build.sh, which switches on
+# Google reCAPTCHA for the forms once the keys are added in Netlify (see README).
+
+[build]
+  publish = "."
+  command = "sh netlify-build.sh"
+
+# Images and video change rarely, so let browsers cache them for a week.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"

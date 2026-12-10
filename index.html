@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crust Culture | Stonebaked Pizza Pop Up, Huddersfield</title>
+<meta name="description" content="Crust Culture: independent stonebaked pizza pop up from Huddersfield. Hand stretched dough, baked on stone to order at pubs, parties, weddings and events across Yorkshire and beyond.">
+<meta name="theme-color" content="#140B09">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crust Culture">
+<meta property="og:title" content="Crust Culture | Stonebaked Pizza Pop Up, Huddersfield">
+<meta property="og:description" content="Crust Culture: independent stonebaked pizza pop up from Huddersfield. Hand stretched dough, baked on stone to order at pubs, parties, weddings and events across Yorkshire and beyond.">
+<meta property="og:image" content="/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Alfa+Slab+One&family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Crust Culture","servesCuisine":"Pizza","description":"Crust Culture: independent stonebaked pizza pop up from Huddersfield. Hand stretched dough, baked on stone to order at pubs, parties, weddings and events across Yorkshire and beyond.","telephone":"+447908147711","email":"crustculture@outlook.com","areaServed":"Yorkshire","address":{"@type":"PostalAddress","addressLocality":"Huddersfield","addressRegion":"West Yorkshire","addressCountry":"GB"},"sameAs":["https://www.instagram.com/crustculture2023/","https://www.facebook.com/p/crust-culture-ltd-61556945038327/"]}
+</script>
+<style>
+/* base reset */
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+
+/* Layout: photo led street food editorial. Warm black and cream bands, brick red and mustard accents, giant condensed caps, square edges everywhere. One committed look, not theme switched. */
+:root{
+  --ink:#140B09; --ink-2:#1F110D; --red:#B3261E; --red-hot:#C92E22; --deep:#6E130D; --mus:#F2D27C;
+  --cream:#FBF1DC; --paper:#F3E3C3; --text:#2A1510; --muted:#6B5045; --line-d:rgba(251,241,220,.16); --line-l:rgba(42,21,16,.18);
+  --display:Anton,'Arial Narrow',Impact,sans-serif; --slab:'Alfa Slab One',Rockwell,Georgia,serif; --logo-sub:'Archivo Black','Arial Black',sans-serif; --body:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --gut:max(20px,env(safe-area-inset-left,0px)); --gut-r:max(20px,env(safe-area-inset-right,0px));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--cream)}
+img{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0;max-width:62ch}
+h1,h2,h3,h4{margin:0;font-weight:400;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gut-r)}
+.cap{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--body);font-weight:700;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.dark .eyebrow,.hero .eyebrow,.phead .eyebrow,.bigcta .eyebrow{color:var(--mus)}
+.dark{background:var(--ink);color:var(--cream)}
+.dark p{color:rgba(251,241,220,.78)}
+:focus-visible{outline:3px solid var(--mus);outline-offset:3px}
+
+/* buttons: square, hard edged, fill slides in on hover */
+.btn{position:relative;display:inline-flex;white-space:nowrap;align-items:center;gap:14px;min-height:54px;padding:0 26px;font-family:var(--display);font-size:1.12rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid var(--c,var(--red));color:var(--t,var(--cream));background:linear-gradient(var(--h,var(--ink)),var(--h,var(--ink))) no-repeat left/0% 100%,var(--b,var(--red));cursor:pointer;transition:background-size .35s cubic-bezier(.7,0,.2,1),color .25s,border-color .25s;border-radius:0}
+.btn svg{width:20px;height:20px;transition:transform .3s}
+.btn:hover{background-size:100% 100%,auto;color:var(--ht,var(--cream));border-color:var(--hc,var(--ink))}
+.btn:hover svg{transform:translateX(5px)}
+.btn-line{--b:transparent;--c:var(--cream);--t:var(--cream);--h:var(--cream);--ht:var(--ink);--hc:var(--cream)}
+.btn-ink{--b:var(--ink);--c:var(--ink);--h:var(--red);--hc:var(--red)}
+.btn-mus{--b:var(--mus);--c:var(--mus);--t:var(--ink);--h:var(--cream);--ht:var(--ink);--hc:var(--cream)}
+.btn-dline{--b:transparent;--c:var(--ink);--t:var(--ink);--h:var(--ink);--ht:var(--cream);--hc:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.tlink{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;display:inline-flex;gap:10px;align-items:center;border-bottom:2px solid currentColor;padding-bottom:3px}
+.tlink svg{width:18px;height:18px;transition:transform .3s}
+.tlink:hover svg{transform:translateX(4px)}
+
+/* header */
+header.site{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:var(--cream);border-bottom:2px solid var(--ink);transition:box-shadow .3s}
+header.site.solid{box-shadow:0 6px 0 rgba(20,11,9,.08)}
+header.site .wrap{display:flex;align-items:center;gap:28px;height:84px;max-width:1400px}
+.brand img{height:58px;width:auto}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{font-family:var(--logo-sub);text-transform:uppercase;letter-spacing:.1em;font-size:.84rem;color:var(--ink);text-decoration:none;padding:10px 11px;position:relative}
+nav.main a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav.main a:hover::after,nav.main a[aria-current=page]::after{transform:scaleX(1)}
+nav.main a[aria-current=page]{color:var(--red)}
+.hphone{display:flex;align-items:center;gap:12px;white-space:nowrap;text-decoration:none;color:var(--ink)}
+@media (prefers-reduced-motion:no-preference){.hphone .num{display:flex;flex-direction:column;line-height:1}
+.hphone small{font-family:var(--logo-sub);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:5px}
+.hphone b{font-family:var(--slab);font-weight:400;font-size:1.6rem;letter-spacing:.01em;color:var(--ink)}
+.hphone:hover b{color:var(--red)}
+.hcta{min-height:50px;padding:0 22px;font-family:var(--logo-sub);font-size:.84rem;letter-spacing:.1em;--hc:var(--ink)}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+.mnav{position:fixed;inset:0;z-index:70;background:var(--cream);color:var(--ink);display:flex;flex-direction:column;padding:calc(24px + env(safe-area-inset-top,0px)) var(--gut-r) calc(24px + env(safe-area-inset-bottom,0px)) var(--gut)}
+.mnav .top{display:flex;justify-content:space-between;align-items:center}
+.mnav nav{display:flex;flex-direction:column;margin-top:36px;border-top:2px solid var(--ink)}
+.mnav nav a{font-family:var(--logo-sub);text-transform:uppercase;font-size:1.7rem;letter-spacing:.04em;line-height:1;padding:16px 0;border-bottom:1px solid var(--line-l);text-decoration:none;color:var(--ink);display:flex;justify-content:space-between;align-items:center}
+.mnav nav a span{color:var(--red);font-size:1rem}
+.mnav .det b{color:var(--red)}
+
+/* hero */
+.hero{position:relative;min-height:max(560px,100vh);min-height:max(560px,100svh);display:flex;align-items:center;background:var(--ink);color:var(--cream);overflow:hidden;padding-block:calc(84px + env(safe-area-inset-top,0px) + 4vh) 64px}
+.hero .bg{position:absolute;inset:0;background:url(img/hero-poster.jpg) center/cover no-repeat}
+.hero .bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vtoggle{position:absolute;right:var(--gut-r);top:108px;z-index:3;width:44px;height:44px;display:grid;place-items:center;background:transparent;border:2px solid var(--cream);color:var(--cream);cursor:pointer}
+.vtoggle:hover{background:var(--cream);color:var(--ink)}
+.vtoggle svg{width:16px;height:16px}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,11,9,.15) 0%,rgba(20,11,9,.35) 40%,rgba(20,11,9,.88) 66%,rgba(20,11,9,.96) 100%),linear-gradient(0deg,rgba(20,11,9,.85),transparent 35%)}
+.hero .wrap{position:relative;width:100%;max-width:1640px;display:flex;justify-content:flex-end}
+.hero .copy{width:min(1020px,64%);display:flex;flex-direction:column;gap:clamp(16px,2.6vh,26px)}
+.hero h1{font-size:clamp(2.8rem,min(9.4vw,20vh),11.5rem)}
+.hero h1 em{font-style:normal;color:var(--mus)}
+.hero p{font-size:clamp(1.1rem,1.35vw,1.5rem);max-width:56ch}
+.stamp{position:absolute;left:max(4vw,var(--gut));bottom:60px;width:150px;height:150px;z-index:2}
+.stamp svg{width:100%;height:100%}
+.stamp .ring{transform-origin:50% 50%}
+.stamp b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--slab);font-weight:400;color:var(--ink);font-size:1.5rem;line-height:1;text-align:center}
+@media (prefers-reduced-motion:no-preference){.stamp .ring{animation:spin 22s linear infinite}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* service cards straddling the hero */
+.services{position:relative;z-index:3;padding-top:clamp(48px,7vw,90px)}
+.services .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--ink);background:var(--cream)}
+.svc{padding:30px 30px 28px;display:flex;flex-direction:column;gap:12px;text-decoration:none;border-right:2px solid var(--ink);transition:background .3s,color .3s;min-width:0}
+.svc:last-child{border-right:0}
+.svc .k{font-family:var(--body);font-weight:700;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.svc h3{font-family:var(--display);text-transform:uppercase;font-size:2.2rem;line-height:.95}
+.svc p{font-size:.96rem;color:var(--muted)}
+.svc .go{margin-top:auto;display:flex;align-items:center;gap:8px;font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:.95rem}
+.svc .go svg{width:18px;height:18px;transition:transform .3s}
+.svc:hover{background:var(--red);color:var(--cream)}
+.svc:hover .k{color:var(--mus)} .svc:hover p{color:rgba(251,241,220,.85)} .svc:hover .go svg{transform:translateX(5px)}
+
+/* ticker */
+.ticker{background:var(--red);color:var(--cream);overflow:hidden;border-block:2px solid var(--ink)}
+.ticker .track{display:flex;width:max-content;padding-block:18px}
+.ticker span{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.5rem,3vw,2.3rem);letter-spacing:.03em;line-height:1;padding-inline:26px;display:flex;align-items:center;gap:52px;white-space:nowrap}
+.ticker span::after{content:"";flex:none;width:16px;height:16px;background:var(--mus);border-radius:50%}
+@media (prefers-reduced-motion:no-preference){.ticker .track{animation:slide 34s linear infinite}.ticker.rev .track{animation-direction:reverse}}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section.band{padding-block:clamp(72px,10vw,130px)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px;margin-bottom:52px}
+.sec-head h2{font-size:clamp(2.8rem,6.4vw,5.6rem)}
+.sec-head .stack{display:flex;flex-direction:column;gap:14px}
+
+/* intro statement + collage */
+.intro .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,90px);align-items:center}
+.intro h2{font-size:clamp(3rem,7vw,6.2rem)}
+.intro h2 span{display:block}
+.intro h2 .r{color:var(--red)}
+.intro .txt{display:flex;flex-direction:column;gap:24px;margin-top:30px}
+.collage{position:relative;aspect-ratio:1/1.08;max-width:560px;width:100%;justify-self:end}
+.collage::before{content:"";position:absolute;right:0;top:8%;width:62%;height:80%;background:var(--mus)}
+.collage img{position:absolute;object-fit:cover;border:2px solid var(--ink)}
+.collage .a{left:0;top:0;width:58%;height:66%}
+.collage .b{right:6%;bottom:0;width:56%;height:62%}
+.collage .tag{position:absolute;left:6%;bottom:9%;background:var(--ink);color:var(--cream);font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;padding:12px 16px;font-size:1rem;line-height:1.1}
+.collage .tag b{display:block;color:var(--mus);font-weight:400;font-size:1.6rem}
+
+/* landlords */
+.land{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:640px}
+.land .ph{position:relative;background:url(img/topping.jpg) center/cover;min-height:420px}
+.land .ph span{position:absolute;left:0;top:40px;background:var(--mus);color:var(--ink);font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;padding:12px 20px 12px var(--gut)}
+.land .body{padding:clamp(56px,7vw,100px) var(--gut-r) clamp(56px,7vw,100px) clamp(28px,6vw,90px);display:flex;flex-direction:column;gap:28px;justify-content:center}
+.land h2{font-size:clamp(3rem,6.4vw,6rem)}
+.land h2 em{font-style:normal;color:var(--mus)}
+.benefits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line-d)}
+.benefits div{padding:22px 22px 22px 0;border-bottom:1px solid var(--line-d);display:flex;flex-direction:column;gap:6px;min-width:0}
+.benefits div:nth-child(odd){border-right:1px solid var(--line-d)}
+.benefits div:nth-child(even){padding-left:22px}
+.benefits h3{font-family:var(--display);text-transform:uppercase;font-size:1.5rem;letter-spacing:.02em;color:var(--cream);line-height:1}
+.benefits p{font-size:.95rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.step{display:flex;flex-direction:column;gap:14px;min-width:0}
+.step .im{position:relative;aspect-ratio:3/4;overflow:hidden;border:2px solid var(--ink);background:var(--ink)}
+.step .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.step:hover .im img{transform:scale(1.05)}
+.step .n{position:absolute;left:0;bottom:0;background:var(--red);color:var(--cream);font-family:var(--display);font-size:2.6rem;line-height:1;padding:10px 16px 8px}
+.step h3{font-family:var(--display);text-transform:uppercase;font-size:1.9rem;line-height:1}
+.step p{font-size:.95rem;color:var(--muted)}
+
+/* menu teaser */
+.menu-t{background:var(--paper);border-block:2px solid var(--ink)}
+.menu-t .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,80px);align-items:start}
+.mlist{display:flex;flex-direction:column}
+.mrow{display:grid;grid-template-columns:1fr;gap:6px;align-items:baseline;padding-block:16px;border-bottom:1px solid var(--line-l)}
+.mrow b{font-family:var(--display);text-transform:uppercase;font-weight:400;font-size:1.55rem;letter-spacing:.02em;line-height:1}
+.mrow i{border-bottom:2px dotted rgba(42,21,16,.35);transform:translateY(-5px)}
+.mrow em{font-style:normal;font-family:var(--display);font-size:1.3rem;color:var(--red);font-variant-numeric:tabular-nums}
+.mrow small{grid-column:1/-1;color:var(--muted);font-size:.92rem}
+.tg{display:inline-block;vertical-align:middle;margin-left:8px;font-family:var(--body);font-weight:700;font-size:.62rem;letter-spacing:.12em;padding:3px 7px;background:var(--ink);color:var(--cream);transform:translateY(-3px)}
+.tg.v{background:#2F6B33}.tg.n{background:var(--mus);color:var(--ink)}.tg.s{background:var(--red)}
+.mfig{position:relative}
+.mfig img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border:2px solid var(--ink)}
+.spec{position:relative;margin:-90px 0 0 auto;width:min(380px,88%);background:var(--mus);border:2px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:10px 10px 0 var(--ink)}
+.spec h3{font-family:var(--display);text-transform:uppercase;font-size:2rem;line-height:1}
+.spec ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.spec li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid rgba(20,11,9,.25);font-weight:600}
+.spec li span{font-family:var(--display);font-weight:400;font-size:1.1rem}
+
+/* reviews */
+.revs{overflow:hidden;padding-block:6px 10px}
+.revs .track{display:flex;gap:22px;width:max-content;padding-inline:11px}
+@media (prefers-reduced-motion:no-preference){.revs .track{animation:slide 55s linear infinite}.revs:hover .track,.revs:focus-within .track{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.revs{overflow-x:auto}}
+.rev{width:min(380px,80vw);flex:none;border:2px solid var(--line-d);padding:28px;display:flex;flex-direction:column;gap:16px;min-height:250px}
+.rev .q{font-family:var(--slab);font-size:3.4rem;line-height:.6;color:var(--mus);height:28px}
+.rev p{color:var(--cream);font-size:1.02rem}
+.rev .who{margin-top:auto;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;color:var(--mus)}
+.rev .stars{display:flex;gap:3px}
+.rev .stars svg{width:18px;height:18px;fill:var(--mus)}
+.rev.ph{border-style:dashed}
+.rev.ph p{color:rgba(251,241,220,.55)}
+.rev.ph .stars svg{fill:none;stroke:var(--mus);stroke-width:1.5}
+
+/* big cta */
+.bigcta{position:relative;overflow:hidden;background:var(--ink);color:var(--cream)}
+.bigcta .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);min-height:620px}
+.bigcta .body{display:flex;flex-direction:column;justify-content:center;gap:28px;padding:clamp(60px,8vw,110px) clamp(28px,5vw,70px) clamp(60px,8vw,110px) var(--gut)}
+.bigcta h2{font-size:clamp(3.4rem,8.4vw,8rem)}
+.bigcta h2 em{font-style:normal;color:var(--red-hot);-webkit-text-stroke:0}
+.bigcta .ph{background:url(img/cheese.jpg) center 60%/cover;min-height:420px}
+.contact-strip{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr) minmax(0,1fr);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d)}
+.contact-strip div{padding:18px 18px 18px 0;min-width:0}
+.contact-strip div+div{padding-left:18px;border-left:1px solid var(--line-d)}
+.contact-strip b{display:block;font-family:var(--body);font-size:.95rem;letter-spacing:0;text-transform:none;color:rgba(251,241,220,.72);font-weight:500;margin-bottom:2px}
+.contact-strip span{font-family:var(--display);font-size:1.1rem;letter-spacing:.03em;user-select:all;overflow-wrap:anywhere}
+
+/* blog */
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.post-card{display:flex;flex-direction:column;text-decoration:none;border:2px solid var(--ink);background:var(--cream);min-width:0;transition:transform .3s,box-shadow .3s}
+.post-card:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--red)}
+.post-card .im{aspect-ratio:4/3;overflow:hidden;border-bottom:2px solid var(--ink)}
+.post-card .im img{width:100%;height:100%;object-fit:cover}
+.post-card .bd{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.post-card .k{font-weight:700;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.post-card h3{font-family:var(--display);text-transform:uppercase;font-size:1.7rem;line-height:1}
+.post-card p{font-size:.95rem;color:var(--muted)}
+.post-card .go{margin-top:auto;font-family:var(--display);text-transform:uppercase;letter-spacing:.06em}
+
+/* insta strip */
+.insta{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--ink)}
+.insta a{position:relative;aspect-ratio:1/1;overflow:hidden;display:block}
+.insta img{width:100%;height:100%;object-fit:cover;transition:transform .5s,opacity .3s}
+.insta a:hover img{transform:scale(1.06);opacity:.45}
+.insta a.lbl{aspect-ratio:auto;overflow:visible;display:inline-block}
+.insta .lbl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;background:var(--mus);color:var(--ink);font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;padding:12px 18px;border:2px solid var(--ink);white-space:nowrap;text-decoration:none}
+
+/* inner pages */
+.phead{position:relative;background:var(--ink);color:var(--cream);padding-block:170px 70px;overflow:hidden}
+.phead .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.42}
+.phead::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--ink) 0%,rgba(20,11,9,.2) 70%)}
+.phead .wrap{position:relative;z-index:1;display:flex;flex-direction:column;gap:20px}
+.phead h1{font-size:clamp(3.6rem,10vw,9rem)}
+.phead p{font-size:1.1rem;color:rgba(251,241,220,.8)}
+.note{border:2px dashed var(--ink);padding:14px 18px;font-size:.93rem;background:var(--paper)}
+.specials-big{background:var(--mus);border:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.specials-big .t{padding:36px;border-right:2px solid var(--ink);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.specials-big .t h2{font-size:clamp(2.6rem,5vw,4.4rem)}
+.specials-big .l{padding:16px 36px;display:flex;flex-direction:column}
+.specials-big .mrow{border-color:rgba(20,11,9,.25)}
+.specials-big .mrow em{color:var(--ink)}
+.menu-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 70px}
+.menu-sec{display:flex;flex-direction:column;gap:6px}
+.menu-sec h2{font-size:clamp(2.4rem,4.4vw,3.6rem);color:var(--red);border-bottom:3px solid var(--ink);padding-bottom:12px}
+
+.formwrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);border:2px solid var(--ink)}
+.formwrap form,.formwrap .done{padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 22px;align-content:start}
+.formwrap .full{grid-column:1/-1}
+.formwrap aside{background:var(--ink);color:var(--cream);padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;gap:28px}
+.formwrap aside h3{font-family:var(--display);text-transform:uppercase;font-size:1.8rem;line-height:1;color:var(--mus)}
+.formwrap aside ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.formwrap aside li{display:flex;gap:12px;color:rgba(251,241,220,.85);font-size:.96rem}
+.formwrap aside li::before{content:"";flex:none;width:9px;height:9px;margin-top:9px;background:var(--red);transform:rotate(45deg)}
+label.f{display:flex;flex-direction:column;gap:8px;font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;min-width:0}
+input,select,textarea{font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;font-weight:500;color:var(--text);background:#FFFBF2;border:2px solid var(--ink);border-radius:0;padding:13px 14px;min-height:52px;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red);box-shadow:4px 4px 0 var(--red)}
+textarea{min-height:140px;resize:vertical}
+.done{align-content:center!important}
+.done h3{font-family:var(--display);text-transform:uppercase;font-size:2.6rem;line-height:1;color:var(--red)}
+
+article.post{max-width:760px;display:flex;flex-direction:column;gap:22px}
+article.post h3{font-family:var(--display);text-transform:uppercase;font-size:2rem;line-height:1;margin-top:12px}
+article.post p{font-size:1.08rem}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
+.about-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid var(--ink);box-shadow:14px 14px 0 var(--mus)}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--cream)}
+.values div{padding:34px 30px 10px 0;display:flex;flex-direction:column;gap:12px;min-width:0}
+.values div+div{padding-left:30px;border-left:1px solid var(--line-d)}
+.values h3{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.2rem,4vw,3.4rem);line-height:.95;color:var(--mus)}
+.ph-box{border:2px dashed var(--ink);background:var(--paper);padding:48px 24px;text-align:center;font-weight:600;color:var(--muted)}
+.det{display:flex;flex-direction:column;gap:2px}
+.det b{font-size:.95rem;letter-spacing:0;text-transform:none;color:rgba(251,241,220,.72);font-weight:500}
+.det span{font-family:var(--display);font-size:1.5rem;letter-spacing:.03em;user-select:all;overflow-wrap:anywhere}
+.det a{color:var(--cream)}
+
+/* footer */
+footer.site{background:var(--ink);color:var(--cream);border-top:6px solid var(--red);overflow:hidden}
+footer .wrap{padding-block:64px calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:44px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
+footer .cols h4{font-family:var(--body);font-weight:700;color:var(--cream);font-size:1.05rem;margin-bottom:12px}
+.social{display:flex;gap:10px;margin-top:14px}
+.social a{width:46px;height:46px;display:grid!important;place-items:center;padding:0!important;border:2px solid currentColor;color:var(--cream)!important;transition:background .2s,color .2s,border-color .2s}
+.social a:hover{background:var(--red);border-color:var(--red)}
+.social svg{width:22px;height:22px}
+.mnav .social a{color:var(--ink)!important}
+.mnav .social a:hover{color:var(--cream)!important}
+footer .cols a{display:block;text-decoration:none;color:rgba(251,241,220,.8);padding:5px 0}
+footer .cols a:hover{color:var(--mus)}
+footer .cols p{color:rgba(251,241,220,.72);font-size:.95rem}
+.mega{font-family:var(--display);text-transform:uppercase;line-height:.8;font-size:clamp(3.4rem,15.4vw,15rem);color:var(--red);white-space:nowrap;width:100%;overflow:hidden}
+.mega span{display:inline-block}
+footer .base a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+footer .base a:hover{color:var(--mus)}
+.spec-sub{font-size:1.15rem;margin-top:14px;max-width:62ch}
+.fnote{font-size:.9rem;color:var(--muted)}
+.fnote a{color:var(--red)}
+.legal{max-width:760px;display:flex;flex-direction:column;gap:16px}
+.legal h2{font-family:var(--body);font-weight:700;font-size:1.5rem;color:var(--red);margin-top:22px;line-height:1.25}
+.legal ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;max-width:62ch}
+.legal li::marker{color:var(--red)}
+.legal a{color:var(--red)}
+.legal .upd{color:var(--muted);font-size:.95rem}
+.legal .fill{background:var(--mus);padding:0 6px;font-weight:600}
+footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid var(--line-d);padding-top:20px;font-size:.92rem;color:rgba(251,241,220,.65)}
+
+/* responsive */
+@media (max-width:1220px){nav.main{display:none}.burger{display:inline-flex}.hphone{margin-left:auto}.burger{margin-left:0}}
+@media (max-width:760px){.hphone{display:none}}
+@media (max-width:1080px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}footer .cols{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){
+  .services .grid,.posts,.values,.contact-strip{grid-template-columns:1fr}
+  .svc{border-right:0;border-bottom:2px solid var(--ink)} .svc:last-child{border-bottom:0}
+  .intro .grid,.land,.menu-t .grid,.bigcta .grid,.specials-big,.formwrap,.about-grid,.menu-cols{grid-template-columns:1fr}
+  .collage{justify-self:start}
+  .bigcta .ph{border-left:0;border-top:2px solid var(--red);min-height:360px}
+  .specials-big .t{border-right:0;border-bottom:2px solid var(--ink)}
+  .values div,.values div+div{padding-left:0;border-left:0;border-bottom:1px solid var(--line-d);padding-bottom:26px}
+  .contact-strip div+div{padding-left:0;border-left:0;border-top:1px solid var(--line-d)}
+  .insta{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hero{align-items:flex-end}
+  .hero .copy{width:100%}
+  .hero h1{font-size:clamp(3rem,12.5vw,4.8rem)}
+  .hero .bg video{object-position:35% center}
+  .hero .bg::after{background:linear-gradient(0deg,rgba(20,11,9,.96) 0%,rgba(20,11,9,.82) 45%,rgba(20,11,9,.25) 100%)}
+  .stamp{top:110px;bottom:auto;right:var(--gut-r);left:auto;width:112px;height:112px}
+  .stamp b{font-size:1.1rem}
+}
+@media (max-width:560px){
+  .hcta{display:none}.burger{margin-left:auto}
+  .stamp{display:none}
+  .hero{padding-top:120px}
+  .brand img{height:48px}
+  .steps,.benefits{grid-template-columns:1fr}
+  .benefits div:nth-child(odd){border-right:0}.benefits div:nth-child(even){padding-left:0}
+  .formwrap form,.formwrap .done{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ferr{color:var(--red);font-weight:600;margin:0}
+.cap-slot{min-height:78px}
+.cap-slot .g-recaptcha{transform-origin:0 0}
+button[disabled]{opacity:.7;cursor:progress}
+</style>
+</head>
+<body>
+<header class="site" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Crust Culture home"><img src="logo-h.svg" alt="Crust Culture, Stonebaked Pizza"></a>
+    <nav class="main" aria-label="Main">
+      <a href="#home" data-nav="home">Home</a><a href="#menu" data-nav="menu">Menu</a><a href="#about" data-nav="about">About</a><a href="#blog" data-nav="blog">Blog</a><a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <a class="hphone" href="tel:07908147711" aria-label="Call or text 07908 147711"><span class="num"><small>Call or text</small><b>07908 147711</b></span></a>
+    <a class="btn hcta" href="#book-us">Book now</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <div class="top"><img src="logo-h.svg" alt="Crust Culture" style="height:46px;width:auto"><button class="burger" style="display:inline-flex" id="mclose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <nav aria-label="Mobile"><a href="#home">Home<span>01</span></a><a href="#menu">Menu<span>02</span></a><a href="#book-us">Book us<span>03</span></a><a href="#about">About<span>04</span></a><a href="#blog">Blog<span>05</span></a><a href="#contact">Contact<span>06</span></a></nav>
+  <div style="margin-top:auto"><div class="det"><b>Call or text</b><span>07908 147711</span></div><div class="social"><a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" aria-label="Crust Culture on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/p/crust-culture-ltd-61556945038327/" target="_blank" rel="noopener" aria-label="Crust Culture on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a></div></div>
+</div>
+
+<main>
+<!-- HOME -->
+<div data-page="home">
+  <section class="hero">
+    <div class="bg"><video id="hero-video" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-label="Toppings being scattered over a fresh pizza"><source src="img/hero.mp4" type="video/mp4"></video></div>
+    <button class="vtoggle" id="vtoggle" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <div class="stamp" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#F2D27C"/><g class="ring"><defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text font-family="Anton,Impact,sans-serif" font-size="18" fill="#140B09"><textPath href="#ring" textLength="462" lengthAdjust="spacing">HAND STONEBAKED PIZZA • HAND STONEBAKED PIZZA •</textPath></text></g><circle cx="100" cy="100" r="50" fill="none" stroke="#140B09" stroke-width="2"/></svg>
+      <b>Est.<br>2023</b>
+    </div>
+    <div class="wrap">
+      <div class="copy">
+        <h1 class="cap">Proper pizza. <em>Stonebaked.</em></h1>
+        <p>We turn up with the gazebo and the ovens, stretch every base by hand and bake it to order while you watch. Pubs, parties, weddings and markets across Yorkshire and beyond.</p>
+        <div class="row"><a class="btn" href="#book-us">Book now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn btn-line" href="#menu">See the menu</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="services"><div class="wrap"><div class="grid">
+    <a class="svc" href="#post-pubs"><h3>Pop ups</h3><p>Pubs, bars and venues across Yorkshire. No kitchen? We set up outside and the pizza comes to you.</p><span class="go">How it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+    <a class="svc" href="#book-us"><h3>Private parties</h3><p>Fresh pizza beats a cold buffet every time. Tell us the date and the numbers.</p><span class="go">Check your date <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+    <a class="svc" href="#book-us"><h3>Events and markets</h3><p>We bring the gazebo, the ovens and the team. You bring the crowd.</p><span class="go">Book the van <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+  </div></div></div>
+
+  <section class="band intro"><div class="wrap grid">
+    <div>
+      <h2 class="cap"><span>We turn up.</span><span class="r">We fire up.</span></h2>
+      <div class="txt">
+        <p>Crust Culture started in Huddersfield in 2023 with a simple idea: take proper stonebaked pizza out to where people already are. Three years on we're still independent and still doing it the same way. All dough is made fresh 24 to 48 hours in advance. No frozen dough. Dough stretched by hand. Good ingredients, treated properly. Baked straight on hot stone for a crisp base and a light, airy crust.</p>
+        <div class="row" style="margin-top:6px"><a class="tlink" href="#about">Our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+    <div class="collage">
+      <img class="a" src="img/dough.jpg" alt="Hands pressing out a pizza base">
+      <img class="b" src="img/sauce.jpg" alt="Sauce going onto fresh dough">
+      <div class="tag">Hand stretched<b>Every single base</b></div>
+    </div>
+  </div></section>
+
+  <div class="ticker" aria-hidden="true"><div class="track" data-ticker="Hand crafted|High quality|Stonebaked pizza|Pop ups|Private parties|Events and markets"></div></div>
+
+  <section class="dark"><div class="land">
+    <div class="ph" role="img" aria-label="Toppings being added to a pizza"></div>
+    <div class="body">
+      <h2 class="cap">No kitchen? <em>No problem.</em></h2>
+      <p>Pubs that don't serve food are where we do some of our best work. When the oven is fired up outside, more people come through the door and more drinks go over the bar.</p>
+      <div class="benefits">
+        <div><h3>More footfall</h3><p>Pizza night gives people a reason to pick your pub.</p></div>
+        <div><h3>Stronger wet sales</h3><p>Fed customers stay longer and order another round.</p></div>
+        <div><h3>Nothing to run</h3><p>We bring the ovens, the gazebo and the team.</p></div>
+        <div><h3>One off or regular</h3><p>Try a single night or make us a fixture.</p></div>
+      </div>
+      <div class="row"><a class="btn btn-mus" href="#book-us">Book a pub night <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="sec-head"><div class="stack"><h2 class="cap">From dough to stone</h2></div><p>No shortcuts and no frozen bases. Four steps, done to order, right in front of you.</p></div>
+    <div class="steps">
+      <div class="step"><div class="im"><img src="img/dough.jpg" alt="Pressing out the dough" loading="lazy"><span class="n">01</span></div><h3>Stretch</h3><p>Each dough ball is pressed out and stretched by hand.</p></div>
+      <div class="step"><div class="im"><img src="img/sauce.jpg" alt="Spreading the tomato sauce" loading="lazy"><span class="n">02</span></div><h3>Sauce</h3><p>A layer of tomato sauce, spread right to the edge.</p></div>
+      <div class="step"><div class="im"><img src="img/cheese.jpg" alt="Scattering cheese over the pizza" loading="lazy"><span class="n">03</span></div><h3>Top</h3><p>Mozzarella and toppings, scattered on generously.</p></div>
+      <div class="step"><div class="im"><img src="img/oven.jpg" alt="A pizza fresh from the oven" loading="lazy" style="object-position:center 85%"><span class="n">04</span></div><h3>Bake</h3><p>Straight onto hot stone until the crust blisters.</p></div>
+    </div>
+  </div></section>
+
+  <section class="band menu-t"><div class="wrap grid">
+    <div>
+      <h2 class="cap" style="font-size:clamp(2.8rem,6vw,5.2rem);margin:0 0 28px">On the menu</h2>
+      <div class="mlist" id="home-menu"></div>
+      <div class="row" style="margin-top:32px"><a class="btn btn-ink" href="#menu">Full menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="mfig">
+      <img src="img/peel.jpg" alt="A topped pizza on a peel, ready for the oven" loading="lazy">
+      <div class="spec"><h3>Specials</h3><p style="font-weight:600">Check the specials board on the night.</p><h3 style="font-size:1.4rem;margin-top:6px">Extras</h3><ul id="home-specials"></ul></div>
+    </div>
+  </div></section>
+
+  <section class="band dark" aria-labelledby="rev-h">
+    <div class="wrap sec-head" style="margin-bottom:40px"><div class="stack"><h2 class="cap" id="rev-h">Word on the street</h2></div><a class="btn btn-line" href="https://share.google/X55xjKmPpVLw1BhaC" target="_blank" rel="noopener">Read our Google reviews</a></div>
+    <div class="revs"><div class="track" id="rev-track"></div></div>
+  </section>
+
+  <section class="bigcta"><div class="grid">
+    <div class="body">
+      <h2 class="cap">Got a date? <em>Let's talk pizza.</em></h2>
+      <p>Send us the date, the place and rough numbers and we'll come back to you to sort the rest.</p>
+      <div class="contact-strip"><div><b>Call or text</b><span>07908 147711</span></div><div><b>Email</b><span>crustculture@outlook.com</span></div><div><b>Instagram</b><span>@crustculture2023</span></div></div>
+      <div class="row"><a class="btn" href="#book-us">Make an enquiry <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="ph" role="img" aria-label="A pizza in front of a tiled dome oven"></div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="sec-head"><div class="stack"><h2 class="cap">Fresh out the oven</h2></div><a class="btn btn-dline" href="#blog">All posts</a></div>
+    <div class="posts" data-posts></div>
+  </div></section>
+
+  <div class="insta">
+    <a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" class="lbl">@crustculture2023</a>
+    <a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/topping.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/peel.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/cheese.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/window.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/hero.jpg" alt="" loading="lazy"></a>
+    <a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/dough.jpg" alt="" loading="lazy"></a>
+  </div>
+</div>
+
+<!-- MENU -->
+<div data-page="menu" hidden>
+  <div class="phead"><div class="bg" style="background-image:url(img/peel.jpg)"></div><div class="wrap"><h1 class="cap">Hand crafted.<br>Stonebaked.</h1><p>Every pizza is made to order and baked on stone, right in front of you.</p></div></div>
+  <section class="band"><div class="wrap" style="display:flex;flex-direction:column;gap:64px">
+    <div class="menu-sec"><h2 class="cap">Specials</h2><p class="spec-sub">Our specials are what make us stand out. They rotate all the time, so check the specials board on the night to see what we're cooking.</p></div>
+    <div class="menu-cols" id="menu-cols"></div>
+    <p class="note"><strong>Allergens:</strong> please be aware that our food may contain or come into contact with common allergens, such as dairy, eggs, soybeans, tree nuts, peanuts, fish, shellfish or wheat. Speak to the team before you order and we'll talk you through the ingredients.</p>
+    <div class="row"><a class="btn" href="#book-us">Book us for your event <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+  </div></section>
+</div>
+
+<!-- BOOK US -->
+<div data-page="book-us" hidden>
+  <div class="phead"><div class="bg" style="background-image:url(img/oven.jpg);background-position:center 70%"></div><div class="wrap"><h1 class="cap">Let's get you<br>in the diary.</h1><p>Pub nights, parties, weddings, markets and work dos. Tell us what you're planning and we'll get back to you.</p></div></div>
+  <section class="band"><div class="wrap"><div class="formwrap">
+    <div>
+      <form id="form-book" data-form="booking" novalidate name="booking" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-recaptcha="pending">
+        <input type="hidden" name="form-name" value="booking">
+        <p class="hp" aria-hidden="true"><label>Leave this empty if you are human <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label class="f" for="b-name">Your name<input id="b-name" name="name" required autocomplete="name"></label>
+        <label class="f" for="b-email">Email<input id="b-email" name="email" type="email" required autocomplete="email"></label>
+        <label class="f" for="b-phone">Phone<input id="b-phone" name="phone" type="tel" autocomplete="tel"></label>
+        <label class="f" for="b-type">Type of event<select id="b-type" name="type" required><option value="">Please choose</option><option>Pub night</option><option>Private party</option><option>Wedding</option><option>Work or corporate event</option><option>Festival or market</option><option>Something else</option></select></label>
+        <label class="f" for="b-date">Event date<input id="b-date" name="date" type="date" required></label>
+        <label class="f" for="b-guests">Rough number of guests<input id="b-guests" name="guests" type="number" min="1" inputmode="numeric"></label>
+        <label class="f full" for="b-venue">Venue name and postcode<input id="b-venue" name="venue" required></label>
+        <label class="f full" for="b-msg">Anything else we should know?<textarea id="b-msg" name="message" placeholder="Timings, outdoor space, access for the van, dietary needs"></textarea></label>
+        <div class="full cap-slot" hidden></div>
+        <div class="full"><button class="btn" type="submit">Send enquiry <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+        <p class="full fnote">We'll only use your details to reply to you and manage your booking. Read our <a href="#privacy">privacy policy</a>.</p>
+      </form>
+      <div class="done" id="done-booking" hidden tabindex="-1"></div>
+    </div>
+    <aside>
+      <div><h3>What we bring</h3><ul><li>Our gazebo, ovens and everything we need to cook.</li><li>A friendly team who serve fresh to order.</li><li>A menu agreed with you in advance.</li></ul></div>
+      <div><h3>What we need</h3><ul><li>A flat outdoor space to set up.</li><li>Access for our van on the day.</li><li>A rough idea of numbers and timings.</li></ul></div>
+      <p style="border:2px solid var(--mus);padding:16px 18px;color:var(--cream);font-size:.98rem">Please note, for private bookings there is a 30% non-refundable deposit. We will supply more info at the time of booking.</p>
+      <div class="det" style="margin-top:auto"><b>Prefer to talk?</b><span>07908 147711</span></div>
+    </aside>
+  </div></div></section>
+</div>
+
+<!-- ABOUT -->
+<div data-page="about" hidden>
+  <div class="phead"><div class="bg" style="background-image:url(img/window.jpg);background-position:center 30%"></div><div class="wrap"><h1 class="cap">Independent.<br>Local. Proud<br>of our crust.</h1></div></div>
+  <section class="band"><div class="wrap about-grid">
+    <div style="display:flex;flex-direction:column;gap:22px">
+      <h2 class="cap" style="font-size:clamp(2.6rem,5vw,4.2rem)">My story</h2>
+      <p>I'm Tom, the founder of Crust Culture. After years of working a job I didn't enjoy, I decided to risk it all in 2023 and pursue what I actually love: proper, great food.</p>
+      <p>Having always been obsessed with the street food and festival scene, pizza felt like a no-brainer. I was fed up with the lack of authentic, high-quality pizza in the local area, so I set out to change that, and Crust Culture was born.</p>
+      <p>When I get into something, I go all out. Our rotating specials are what really set us apart from the crowd. Try our specials and experience pizza like nothing you've ever had before.</p>
+    </div>
+    <img src="img/window.jpg" alt="Saucing pizza bases by the window" loading="lazy">
+  </div></section>
+  <section class="band dark"><div class="wrap">
+    <div class="sec-head"><div class="stack"><h2 class="cap">A taste of artisan</h2></div></div>
+    <div class="values">
+      <div><h3>Hand crafted</h3><p>Every pizza is made by hand, one at a time. Nothing arrives ready made.</p></div>
+      <div><h3>High quality</h3><p>Good ingredients, treated properly. You can taste the difference.</p></div>
+      <div><h3>Stonebaked</h3><p>Baked directly on hot stone for a crisp base and a proper crust.</p></div>
+    </div>
+  </div></section>
+  <section class="band"><div class="wrap" style="display:flex;flex-direction:column;gap:28px">
+    <h2 class="cap" style="font-size:clamp(2.6rem,5vw,4.2rem)">Meet the team</h2>
+    <div class="ph-box">Team photo and names to go here.</div>
+    <div class="row"><a class="btn" href="#book-us">Book us</a><a class="btn btn-dline" href="#contact">Get in touch</a></div>
+  </div></section>
+</div>
+
+<!-- BLOG -->
+<div data-page="blog" hidden>
+  <div class="phead"><div class="bg" style="background-image:url(img/cheese.jpg);background-position:center 40%"></div><div class="wrap"><h1 class="cap">Fresh out<br>the oven.</h1><p>News, tips and behind the scenes from the Crust Culture gazebo.</p></div></div>
+  <section class="band"><div class="wrap"><div class="posts" data-posts></div></div></section>
+</div>
+<div data-page="post" hidden>
+  <div class="phead"><div class="bg" id="post-bg"></div><div class="wrap"><a class="tlink" href="#blog" style="align-self:flex-start;color:var(--mus)">All posts</a><h1 class="cap" id="post-title" style="font-size:clamp(2.8rem,7vw,6rem)"></h1></div></div>
+  <section class="band"><div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+    <article class="post" id="post-body"></article>
+    <div class="row"><a class="btn" href="#book-us">Book us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+  </div></section>
+</div>
+
+<!-- CONTACT -->
+<div data-page="contact" hidden>
+  <div class="phead"><div class="bg" style="background-image:url(img/hero.jpg)"></div><div class="wrap"><h1 class="cap">Say hello.</h1><p>Got a question that isn't a booking? Drop us a message. For events, the Book Us form is quickest.</p></div></div>
+  <section class="band"><div class="wrap"><div class="formwrap">
+    <div>
+      <form id="form-contact" data-form="contact" novalidate name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-recaptcha="pending">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hp" aria-hidden="true"><label>Leave this empty if you are human <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label class="f" for="c-name">Your name<input id="c-name" name="name" required autocomplete="name"></label>
+        <label class="f" for="c-email">Email<input id="c-email" name="email" type="email" required autocomplete="email"></label>
+        <label class="f full" for="c-subject">Subject<input id="c-subject" name="subject"></label>
+        <label class="f full" for="c-msg">Message<textarea id="c-msg" name="message" required></textarea></label>
+        <div class="full cap-slot" hidden></div>
+        <div class="full"><button class="btn" type="submit">Send message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+        <p class="full fnote">We'll only use your details to reply to you and manage your booking. Read our <a href="#privacy">privacy policy</a>.</p>
+      </form>
+      <div class="done" id="done-contact" hidden tabindex="-1"></div>
+    </div>
+    <aside>
+      <div class="det"><b>Call or text</b><span>07908 147711</span></div>
+      <div class="det"><b>Email</b><span>crustculture@outlook.com</span></div>
+      <div class="det"><b>Follow us</b><div class="social"><a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" aria-label="Crust Culture on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/p/crust-culture-ltd-61556945038327/" target="_blank" rel="noopener" aria-label="Crust Culture on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a></div></div>
+      <div class="det"><b>Based in</b><span>Huddersfield, West Yorkshire</span></div>
+    </aside>
+  </div></div></section>
+</div>
+
+<!-- PRIVACY -->
+<div data-page="privacy" hidden>
+  <div class="phead"><div class="wrap"><h1 class="cap">Privacy policy.</h1><p>How Crust Culture collects, uses and looks after your personal information.</p></div></div>
+  <section class="band"><div class="wrap"><article class="legal">
+    <p class="upd">Last updated 8 December 2026</p>
+
+    <h2>Who we are</h2>
+    <p>This website is run by Crust Culture Ltd, an independent stonebaked pizza business based in Huddersfield, West Yorkshire. We are a company registered in England and Wales, company number 14879868, with our registered office at 747 Manchester Road, Milnsbridge, Huddersfield, England, HD4 5SW.</p>
+    <p>We are the data controller for the personal information described in this policy. If you have any questions about it, you can contact us at <strong>crustculture@outlook.com</strong> or on <strong>07908 147711</strong>.</p>
+
+    <h2>The information we collect</h2>
+    <p>We only collect information that you choose to give us. This includes:</p>
+    <ul>
+      <li><strong>Booking enquiries:</strong> your name, email address, phone number, the type and date of your event, rough guest numbers, the venue and postcode, and anything else you tell us in your message.</li>
+      <li><strong>Contact form messages:</strong> your name, email address and the content of your message.</li>
+      <li><strong>Bookings and payments:</strong> the details we need to confirm your booking, take your deposit and send invoices. Card and bank payments are handled by our bank or payment provider, and we do not store your full card details.</li>
+      <li><strong>Dietary and allergy information:</strong> if you tell us about allergies or dietary needs for your event, so we can prepare food safely.</li>
+      <li><strong>Messages through other channels:</strong> anything you send us by phone, text, email, Instagram or Facebook.</li>
+    </ul>
+
+    <h2>How we use your information</h2>
+    <p>We use your information to:</p>
+    <ul>
+      <li>reply to your enquiry or message;</li>
+      <li>plan, confirm and deliver your booking, including the menu, timings and setting up on the day;</li>
+      <li>take deposits, send invoices and keep our accounts;</li>
+      <li>prepare food safely for anyone with an allergy or dietary need.</li>
+    </ul>
+    <p>We will not send you marketing emails unless you have asked us to, and we never sell or rent your information to anyone.</p>
+
+    <h2>Our legal reasons for using it</h2>
+    <p>Under UK data protection law we must have a lawful basis for using your information. Ours are:</p>
+    <ul>
+      <li><strong>Contract:</strong> when we need your details to quote for, confirm or carry out a booking.</li>
+      <li><strong>Legitimate interests:</strong> when we reply to general enquiries and messages, which you would reasonably expect us to do.</li>
+      <li><strong>Legal obligation:</strong> when we keep financial records for tax purposes.</li>
+      <li><strong>Consent:</strong> for any allergy or health information you share with us. We use it only to prepare your food safely, and you can withdraw your consent at any time.</li>
+    </ul>
+
+    <h2>Who we share it with</h2>
+    <p>We only share your information when we need to, with:</p>
+    <ul>
+      <li>the companies that provide our email, website hosting and booking tools;</li>
+      <li>Google, whose reCAPTCHA check on our booking and contact forms helps stop spam. It looks at things like your IP address and how you use the page, under Google's <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">privacy policy</a> and <a href="https://policies.google.com/terms" rel="noopener" target="_blank">terms</a>;</li>
+      <li>our bank or payment provider, to process deposits and payments;</li>
+      <li>our accountant, to keep our business records;</li>
+      <li>the police, regulators or courts, if the law requires it.</li>
+    </ul>
+    <p>If you contact us through Instagram or Facebook, Meta also handles that information under its own privacy policy.</p>
+
+    <h2>How long we keep it</h2>
+    <ul>
+      <li>Enquiries that do not lead to a booking: up to 12 months.</li>
+      <li>Booking records, invoices and payment records: 6 years, as required for tax purposes.</li>
+      <li>Allergy and dietary information: deleted once your event has taken place.</li>
+    </ul>
+
+    <h2>Cookies</h2>
+    <p>This website does not use advertising or tracking cookies. It loads its fonts from Google Fonts, which means your browser sends your IP address to Google when the page loads. When you open the booking or contact page, Google reCAPTCHA loads to check you are a real person, and it may set cookies that are strictly needed for that security check. If we add website analytics in the future, we will update this policy and ask for your consent first where the law requires it.</p>
+    <p>Our website links to our Instagram and Facebook pages. When you follow those links, those sites' own privacy policies apply.</p>
+
+    <h2>Keeping your information safe</h2>
+    <p>We take sensible steps to protect your information, including password protected accounts and only keeping what we need. Only the Crust Culture team can see your booking details.</p>
+
+    <h2>Your rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>ask for a copy of the information we hold about you;</li>
+      <li>ask us to correct anything that is wrong or incomplete;</li>
+      <li>ask us to delete your information;</li>
+      <li>ask us to limit how we use it, or object to how we use it;</li>
+      <li>ask us to send your information to another organisation;</li>
+      <li>withdraw your consent at any time, where we rely on it.</li>
+    </ul>
+    <p>To use any of these rights, email us at <strong>crustculture@outlook.com</strong>. There is no charge, and we will reply within one month.</p>
+
+    <h2>Making a complaint</h2>
+    <p>If you are unhappy with how we have handled your information, please talk to us first so we can put it right. You also have the right to complain to the Information Commissioner's Office (ICO), the UK's data protection regulator, at <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">ico.org.uk</a> or on 0303 123 1113.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy from time to time. The date at the top shows when it was last changed.</p>
+  </article></div></section>
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div style="display:flex;flex-direction:column;gap:16px"><img src="logo.svg" alt="Crust Culture" style="width:180px;height:auto;background:var(--cream);padding:10px;border:2px solid var(--mus)"><p>Independent stonebaked pizza pop up from Huddersfield. Pubs, parties, weddings and markets.</p></div>
+      <div><h4>Explore</h4><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#blog">Blog</a></div>
+      <div><h4>Book</h4><a href="#book-us">Book us</a><a href="#post-pubs">Pop ups</a><a href="#contact">Contact</a></div>
+      <div><h4>Get in touch</h4><div class="det"><b>Call or text</b><span style="font-size:1.2rem">07908 147711</span></div><div class="social"><a href="https://www.instagram.com/crustculture2023/" target="_blank" rel="noopener" aria-label="Crust Culture on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/p/crust-culture-ltd-61556945038327/" target="_blank" rel="noopener" aria-label="Crust Culture on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a></div></div>
+    </div>
+    <div class="mega" aria-hidden="true"><span id="mega">Crust Culture</span></div>
+    <div class="base"><span>Hand crafted. High quality. Stonebaked pizza.</span><span>Huddersfield, established 2023 · <a href="#privacy">Privacy policy</a></span></div>
+  </div>
+</footer>
+
+<script>
+const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TAG = {V:'<span class="tg v">V</span>', NEW:'<span class="tg n">New</span>', HOT:'<span class="tg s">Spicy</span>'};
+const MENU = [
+  {title:'Pizzas', items:[
+    ['Margherita','Neapolitan dough, tomato sauce, mozzarella, fresh basil and extra virgin olive oil. Our take on an Italian classic.',''],
+    ['Properoni','Margherita plus pepperoni, TD\'s hot honey and fresh basil.',''],
+    ['Goat','Margherita plus mozzarella, pecorino, creamy goats cheese, mushrooms and honeyed onion relish.',''],
+    ['Ham and Shroom','Margherita plus prosciutto di Parma, mushrooms, pecorino and fresh basil.',''],
+    ['Diavola','Margherita plus pepperoni, spicy nduja salami, sweet and spicy red jalapeños and fresh basil.','HOT']]},
+  {title:'Extras', items:[
+    ['Garlic and herb dip','',''],['Red onion','',''],['Mushrooms','',''],['Jalapeños','',''],['Hot honey drizzle','','']]}
+];
+const row = ([n, d, t = '', pr = '']) => `<div class="mrow"><b>${esc(n)}${t.split(' ').filter(Boolean).map(k => TAG[k]).join('')}</b>${d ? `<small>${esc(d)}</small>` : ''}</div>`;
+document.getElementById('home-menu').innerHTML = MENU[0].items.map(row).join('');
+document.getElementById('home-specials').innerHTML = MENU[1].items.map(([n]) => `<li>${esc(n)}</li>`).join('');
+document.getElementById('menu-cols').innerHTML = MENU.map(s => `<div class="menu-sec"><h2 class="cap">${esc(s.title)}</h2>${s.items.map(row).join('')}</div>`).join('');
+
+document.querySelectorAll('[data-ticker]').forEach(t => { const words = t.dataset.ticker.split('|'); const one = words.map(w => `<span>${esc(w)}</span>`).join(''); t.innerHTML = one + one; });
+
+// Replace these placeholders with real Google reviews: {name:'First name', stars:5, text:'Their words'}
+// REVIEWS: paste real Google reviews here, word for word, and the section appears on the site.
+// Example: {name:'Sarah', stars:5, text:'Best pizza I have had in Huddersfield.'},
+const REVIEWS = [
+  {placeholder:true, name:'', stars:5, text:''}
+];
+const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
+const revCard = (r, clone) => `<div class="rev${r.placeholder ? ' ph' : ''}"${clone ? ' aria-hidden="true"' : ''}><div class="stars"${r.placeholder ? '' : ` role="img" aria-label="${r.stars} out of 5 stars"`}>${STAR.repeat(r.stars)}</div><span class="q" aria-hidden="true">“</span><p>${esc(r.text)}</p><span class="who">${esc(r.name)}</span></div>`;
+if (REVIEWS.every(r => r.placeholder)) document.querySelector('[aria-labelledby="rev-h"]').hidden = true;
+else document.getElementById('rev-track').innerHTML = REVIEWS.map(r => revCard(r)).join('') + REVIEWS.map(r => revCard(r, true)).join('');
+
+const POSTS = [
+  {id:'post-pubs', img:'img/topping.jpg', cat:'Pub nights', title:'Why a pizza pop up works for pubs without a kitchen', blurb:'More footfall, stronger wet sales and nothing extra for you to run.',
+   body:[['p','Running a pub kitchen is a big commitment. There are staff to hire, equipment to buy and maintain, and a lot of rules to keep on top of. For plenty of pubs it simply doesn\'t stack up.'],['p','That doesn\'t mean your customers aren\'t hungry. When there\'s no food on offer, people often have one drink and head off to eat somewhere else.'],['h3','What happens on pizza night'],['p','When we set up at a pub that doesn\'t serve food, two things happen. More people come through the door, and they stay for longer. That means more drinks over the bar for you.'],['h3','What you need to do'],['p','Very little. We bring the gazebo, the ovens and the team. All we need is a flat outdoor space and access for the van. You pour the pints and we handle the pizza.'],['p','Lots of the pubs we work with started with a single night and then made us a regular fixture. If you\'d like to try it, send us a message through the Book Us page.']]},
+  {id:'post-booking', img:'img/peel.jpg', cat:'Events', title:'How to book pizza for your event', blurb:'The five things to tell us so we can give you a quick answer.',
+   body:[['p','Booking us is simple. The more you can tell us up front, the faster we can confirm.'],['h3','The five things we ask'],['p','The date. Where it is, with a postcode. Roughly how many people you\'re feeding. What time you\'d like food served. And whether there\'s a flat outdoor space where we can set up, with access for the van.'],['h3','What happens next'],['p','We\'ll check the diary and come back to you. Then we agree the timings and the menu together, including any dietary needs for your guests.'],['p','On the day we arrive in good time, set up and start baking. Every pizza is made fresh to order, so your guests get theirs hot from the stone.']]},
+  {id:'post-stone', img:'img/oven.jpg', cat:'Behind the scenes', title:'What stonebaked actually means', blurb:'Why baking straight on hot stone makes a better pizza.',
+   body:[['p','You\'ll see the word stonebaked on our banner, and it isn\'t just a nice phrase. It describes exactly how we cook.'],['h3','Heat from below'],['p','A stonebaked pizza goes directly onto a very hot stone, with no tray in between. The stone drives heat straight into the base, which gives you a crisp bottom and a light, airy crust.'],['h3','Fast and fresh'],['p','Because the stone is so hot, the pizza cooks quickly. The toppings stay fresh and the cheese melts without the base drying out.'],['p','It takes a bit more skill than sliding a tray into an oven, but we think you can taste the difference. That\'s what we mean by a taste of artisan.']]}
+];
+document.querySelectorAll('[data-posts]').forEach(el => {
+  el.innerHTML = POSTS.map(p => `<a class="post-card" href="#${p.id}"><div class="im"><img src="${p.img}" alt="" loading="lazy"></div><div class="bd"><span class="k">${esc(p.cat)}</span><h3>${esc(p.title)}</h3><p>${esc(p.blurb)}</p><span class="go">Read post</span></div></a>`).join('');
+});
+
+const PAGES = ['home','menu','book-us','blog','about','contact','privacy'];
+const hdr = document.getElementById('hdr');
+const setSolid = () => hdr.classList.toggle('solid', window.scrollY > 40);
+function show(){
+  let h = (location.hash || '#home').slice(1);
+  const post = POSTS.find(p => p.id === h);
+  if (!post && !PAGES.includes(h)) h = 'home';
+  const page = post ? 'post' : h;
+  if (post) {
+    document.getElementById('post-title').textContent = post.title;
+    document.getElementById('post-bg').style.backgroundImage = `url(${post.img})`;
+    document.getElementById('post-body').innerHTML = post.body.map(([t, x]) => `<${t}>${esc(x)}</${t}>`).join('');
+  }
+  document.querySelectorAll('[data-page]').forEach(el => { el.hidden = el.dataset.page !== page; });
+  const navKey = post ? 'blog' : h;
+  document.querySelectorAll('[data-nav]').forEach(a => a.dataset.nav === navKey ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  closeMenu(); window.scrollTo(0, 0); setSolid();
+}
+const mnav = document.getElementById('mnav'), burger = document.getElementById('burger');
+function closeMenu(){ mnav.hidden = true; burger.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
+burger.addEventListener('click', () => { mnav.hidden = false; burger.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; document.getElementById('mclose').focus(); });
+document.getElementById('mclose').addEventListener('click', closeMenu);
+mnav.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !mnav.hidden) { closeMenu(); burger.focus(); } });
+addEventListener('scroll', setSolid, {passive:true});
+addEventListener('hashchange', show); show();
+const mega = document.getElementById('mega');
+function fitMega(){ const box = mega.parentElement; mega.style.fontSize = '100px'; const w = mega.getBoundingClientRect().width; if (w) mega.style.fontSize = (100 * box.clientWidth / w) + 'px'; }
+fitMega(); addEventListener('resize', fitMega); if (document.fonts) document.fonts.ready.then(fitMega);
+const vid = document.getElementById('hero-video'), vt = document.getElementById('vtoggle');
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>', PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+const setVt = () => { const on = !vid.paused; vt.innerHTML = on ? PAUSE : PLAY; vt.setAttribute('aria-label', on ? 'Pause video' : 'Play video'); };
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { vid.removeAttribute('autoplay'); vid.pause(); }
+vid.addEventListener('play', setVt); vid.addEventListener('pause', setVt); setVt();
+vt.addEventListener('click', () => { if (vid.paused) vid.play().catch(() => {}); else vid.pause(); });
+
+/* Spam protection.
+   1. Honeypot: a hidden "bot-field" that people never see. Bots fill it in, Netlify rejects those.
+   2. Google reCAPTCHA (the "I'm not a robot" tick box). The site key below is filled in
+      automatically on deploy from the SITE_RECAPTCHA_KEY setting in Netlify (see README).
+      Until that setting exists the tick box stays hidden and forms still work with the honeypot. */
+const RECAPTCHA_KEY = '__RECAPTCHA_SITE_KEY__';
+const CAPTCHA_ON = !RECAPTCHA_KEY.startsWith('__');
+const capIds = new Map();
+let capLoading = null;
+function loadCaptcha() {
+  if (!CAPTCHA_ON) return Promise.resolve(false);
+  if (!capLoading) capLoading = new Promise(ok => {
+    window.ccCaptchaReady = () => ok(true);
+    const sc = document.createElement('script');
+    sc.src = 'https://www.google.com/recaptcha/api.js?onload=ccCaptchaReady&render=explicit&hl=en-GB';
+    sc.async = true; sc.defer = true; sc.onerror = () => ok(false);
+    document.head.appendChild(sc);
+  });
+  return capLoading;
+}
+async function renderCaptchas() {
+  if (!(await loadCaptcha())) return;
+  document.querySelectorAll('form[data-form]').forEach(f => {
+    const slot = f.querySelector('.cap-slot');
+    if (!slot || capIds.has(f) || !f.offsetParent) return;
+    slot.hidden = false;
+    const holder = document.createElement('div'); holder.className = 'g-recaptcha'; slot.appendChild(holder);
+    capIds.set(f, grecaptcha.render(holder, { sitekey: RECAPTCHA_KEY, size: slot.clientWidth < 310 ? 'compact' : 'normal' }));
+  });
+}
+/* Only load Google's script when someone opens a page with a form on it. */
+const capCheck = () => setTimeout(renderCaptchas, 50);
+addEventListener('hashchange', capCheck); capCheck();
+document.querySelectorAll('form[data-form]').forEach(f => f.addEventListener('focusin', capCheck));
+const capReset = f => { if (capIds.has(f)) try { grecaptcha.reset(capIds.get(f)); } catch (x) {} };
+
+document.querySelectorAll('form[data-form]').forEach(f => f.addEventListener('submit', async e => {
+  e.preventDefault();
+  const bad = [...f.querySelectorAll('[required]')].find(i => !i.value.trim() || (i.type === 'email' && !/^\S+@\S+\.\S+$/.test(i.value)));
+  if (bad) { bad.focus(); bad.style.borderColor = 'var(--red)'; return; }
+  const kind = f.dataset.form, data = new FormData(f), name = (data.get('name') || '').toString().trim();
+  const btn = f.querySelector('button[type=submit]'), label = btn.innerHTML;
+  const err = f.querySelector('.ferr'); if (err) err.remove();
+  const isBot = (data.get('bot-field') || '').toString() !== '';
+  if (!isBot && CAPTCHA_ON && capIds.has(f) && !(data.get('g-recaptcha-response') || '')) {
+    f.querySelector('.cap-slot').insertAdjacentHTML('afterend', '<p class="full ferr" role="alert">Please tick the box to show you\'re not a robot.</p>');
+    return;
+  }
+  btn.disabled = true; btn.textContent = 'Sending...';
+  try {
+    if (isBot) throw 'bot';
+    const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() });
+    if (!res.ok) throw new Error(res.status);
+  } catch (x) {
+    if (x === 'bot') { f.reset(); }
+    else {
+    capReset(f);
+    btn.disabled = false; btn.innerHTML = label;
+    f.insertAdjacentHTML('beforeend', '<p class="full ferr" role="alert">Sorry, that didn\'t send. Please try again, or call or text us on 07908 147711.</p>');
+    return;
+    }
+  }
+  const box = document.getElementById('done-' + kind);
+  box.innerHTML = `<h3 class="full">Thanks${name ? ', ' + esc(name) : ''}.</h3><p class="full">${kind === 'booking' ? 'Your booking enquiry is on its way to us. We\'ll get back to you as soon as we can to talk through the details.' : 'Your message is on its way to us. We\'ll get back to you as soon as we can.'}</p><div class="full"><button class="btn btn-dline" type="button">Send another</button></div>`;
+  box.querySelector('button').addEventListener('click', () => { f.reset(); capReset(f); btn.disabled = false; btn.innerHTML = label; f.hidden = false; box.hidden = true; });
+  f.hidden = true; box.hidden = false; box.focus();
+}));
+</script>
+</body>
+</html>
