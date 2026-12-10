@@ -39,7 +39,7 @@ Both forms (booking and contact) have three layers:
 2. **Google reCAPTCHA:** the "I'm not a robot" tick box. It needs keys from Google, about five minutes:
    1. Go to google.com/recaptcha/admin and sign in with the Crust Culture Google account (the one with the Google Business Profile is ideal).
    2. Create a key: type **Challenge (v2)**, then **"I'm not a robot" tickbox**.
-   3. Domains: add Tom's domain (for example `crustculture.co.uk`) and the Netlify address (`something.netlify.app`).
+   3. Domains: add Tom's domain (`crustculture.uk`) and the Netlify address (`something.netlify.app`).
    4. Copy the **site key** and the **secret key**.
    5. In Netlify: **Project configuration, Environment variables, Add a variable**. Add `SITE_RECAPTCHA_KEY` with the site key, and `SITE_RECAPTCHA_SECRET` with the secret key. Leave the scopes on the default (all scopes).
    6. **Deploys, Trigger deploy, Deploy site.** The deploy log says "reCAPTCHA switched on" when it has worked.
