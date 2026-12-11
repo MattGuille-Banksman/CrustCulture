@@ -2,7 +2,7 @@
 
 The website for Crust Culture, stonebaked pizza pop up, Huddersfield.
 
-It is a plain static site: one HTML file per page, a shared stylesheet and script, plus images. There is nothing to install and no monthly software to pay for. Netlify hosts it and handles the booking and contact forms.
+It is a static site built from simple content files, with an editor at crustculture.uk/admin. There is nothing to install and no monthly software to pay for. Netlify hosts it and handles the booking and contact forms.
 
 ## Going live tonight (about 20 minutes)
 
@@ -56,43 +56,52 @@ Until the keys are added the tick box simply does not show, and the forms still 
 ### 6. Billing
 All billing sits in Tom's Netlify account. The free plan is enough to start. Keep an eye on usage in the first month: deploys and bandwidth use credits, and the hero video is the heaviest file on the site.
 
-## Making changes later
-Edit files in the repo (on GitHub directly, or push from a computer). Every change to `main` redeploys the site automatically within a minute. Nothing else to do.
+## Editing the website: crustculture.uk/admin
 
-Where to make common edits:
+Blog posts, the menu, Google reviews and the main page text are all edited at **https://crustculture.uk/admin**. Log in with a GitHub account that has write access to this repository.
 
-| What | File |
+- **Blog posts:** new post, add a title, date, category, photo, a short summary (used on the post cards and as the Google description) and the post itself. Click **Publish**. The post gets its own page, appears on the blog page and the home page, and is added to the sitemap. Tick "Save as draft" to keep it hidden.
+- **Menu:** add, remove, reorder and edit pizzas and extras, with Vegetarian, New and Spicy labels.
+- **Google reviews:** add reviews word for word from the Google Business Profile. The reviews section on the home page appears as soon as there is at least one.
+- **Page text:** the home page headline and intro, the about story, the book us page lists and deposit note, and the contact intro.
+
+Each save goes to GitHub and Netlify rebuilds the site, live in a minute or two. Every save is a new deploy, which uses Netlify credits, so make several changes and publish them together where you can.
+
+### One off: switching on the admin login
+1. **GitHub** (the account that owns the repo): Settings, Developer settings, OAuth Apps, **New OAuth App**.
+   - Application name: `Crust Culture admin`
+   - Homepage URL: `https://crustculture.uk`
+   - Authorization callback URL: `https://api.netlify.com/auth/done`
+   - Click Register, copy the **Client ID**, then **Generate a new client secret** and copy it.
+2. **Netlify:** Project configuration, Access & security, **OAuth**, Install provider, **GitHub**. Paste the Client ID and secret and install.
+3. Go to crustculture.uk/admin and click **Login with GitHub**.
+4. To give someone else access (for example Tom), add their GitHub account to this repository with **Write** access: repo Settings, Collaborators.
+
+## How the site is built
+`build.py` turns the files in `content/` (what the admin edits) and the templates in `src/` into the finished site in `public/`. Netlify runs it on every deploy. To preview locally: `python3 build.py`, then open the `public` folder with any local web server.
+
+| Folder | What is in it |
 | --- | --- |
-| Menu | `menu/index.html` (and the short list on the home page, `index.html`) |
-| Blog posts | `blog/<post name>/index.html`, plus the post cards on `blog/index.html` and `index.html` |
-| Google reviews | `assets/site.js`, search for `const REVIEWS` |
-| Styles | `assets/site.css` |
-| Privacy and cookies | `privacy/index.html`, `cookies/index.html` |
-| Cookie banner | paste its code where every page says `<!-- COOKIE BANNER` |
-
-New blog post: copy one of the folders in `blog/`, rename it, change the title, description, canonical link and text, then add it to `sitemap.xml` and link to it from `blog/index.html`.
-
-**Reviews:** the reviews section stays hidden until real reviews are added. Find `REVIEWS` in `assets/site.js`, replace the placeholder with real quotes from Tom's Google Business Profile (name, star rating and text), commit, and the section appears on its own.
+| `content/` | Words, menu, reviews and blog posts (edited through /admin) |
+| `src/pages/` | Page layouts. Privacy and cookie policy text lives here too |
+| `src/partials/` | Header, footer, cookie banner and business details shared by every page |
+| `assets/` | Shared CSS and JavaScript |
+| `img/` | Photos. Uploads from the admin go in `img/uploads` |
+| `admin/` | The editor at /admin and its settings (`config.yml`) |
 
 ## Before announcing the site
 - [ ] Confirm `crustculture@outlook.com` is the right inbox
-- [ ] Add real Google reviews
+- [ ] Add real Google reviews (through /admin)
 - [ ] Read through the three blog posts
 - [ ] Add the reCAPTCHA keys in Netlify (step 4b)
 - [ ] Send one test booking and one test contact message
 
-## What is in here
+## Other files
 | File | What it does |
 | --- | --- |
-| `index.html` | Home page |
-| `menu/`, `book-us/`, `about/`, `blog/`, `contact/`, `privacy/`, `cookies/` | One folder per page, each with its own `index.html` |
-| `blog/<post>/` | One folder per blog post |
-| `assets/site.css`, `assets/site.js` | Shared styles and script for every page |
 | `404.html` | Shown for any page that does not exist |
-| `netlify.toml` | Netlify settings: deploy script, image caching, security headers |
-| `netlify-build.sh` | Runs on each deploy and switches on reCAPTCHA once the keys are in Netlify |
-| `img/` | Photos and the hero video |
-| `logo-h.svg`, `logo.svg` | Header and footer logos |
+| `netlify.toml` | Netlify settings: build command, caching and security headers |
+| `netlify-build.sh` | Runs after the build and switches on reCAPTCHA once the keys are in Netlify |
 | `favicon.ico`, `favicon-48.png`, `apple-touch-icon.png` | Browser and phone icons |
 | `og-image.jpg` | The preview image shown when the link is shared |
-| `sitemap.xml`, `robots.txt` | Help search engines find every page |
+| `robots.txt` | Lets search engines in, keeps them out of /admin. The sitemap is built automatically |

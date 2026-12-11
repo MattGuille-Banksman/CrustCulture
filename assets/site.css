@@ -349,3 +349,6 @@ button[disabled]{opacity:.7;cursor:progress}
 .tbl table{border-collapse:collapse;width:100%;min-width:620px;font-size:.98rem}
 .tbl th,.tbl td{text-align:left;vertical-align:top;padding:12px 14px;border:2px solid var(--line-l)}
 .tbl th{background:var(--paper);font-weight:700}
+.post ul,.post ol{padding-left:22px;display:grid;gap:6px;margin:0}
+.post ul li::marker{color:var(--red)}
+.post img{display:block;width:100%;height:auto;margin:8px 0}

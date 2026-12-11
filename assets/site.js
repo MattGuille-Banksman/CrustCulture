@@ -3,17 +3,6 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const TAG = {V:'<span class="tg v">V</span>', NEW:'<span class="tg n">New</span>', HOT:'<span class="tg s">Spicy</span>'};
 document.querySelectorAll('[data-ticker]').forEach(t => { const words = t.dataset.ticker.split('|'); const one = words.map(w => `<span>${esc(w)}</span>`).join(''); t.innerHTML = one + one; });
 
-// Replace these placeholders with real Google reviews: {name:'First name', stars:5, text:'Their words'}
-// REVIEWS: paste real Google reviews here, word for word, and the section appears on the site.
-// Example: {name:'Sarah', stars:5, text:'Best pizza I have had in Huddersfield.'},
-const REVIEWS = [
-  {placeholder:true, name:'', stars:5, text:''}
-];
-const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
-const revCard = (r, clone) => `<div class="rev${r.placeholder ? ' ph' : ''}"${clone ? ' aria-hidden="true"' : ''}><div class="stars"${r.placeholder ? '' : ` role="img" aria-label="${r.stars} out of 5 stars"`}>${STAR.repeat(r.stars)}</div><span class="q" aria-hidden="true">“</span><p>${esc(r.text)}</p><span class="who">${esc(r.name)}</span></div>`;
-const revSec = document.querySelector('[aria-labelledby="rev-h"]');
-if (revSec && REVIEWS.every(r => r.placeholder)) revSec.hidden = true;
-else if (revSec) document.getElementById('rev-track').innerHTML = REVIEWS.map(r => revCard(r)).join('') + REVIEWS.map(r => revCard(r, true)).join('');
 
 const hdr = document.getElementById('hdr');
 const setSolid = () => hdr.classList.toggle('solid', window.scrollY > 40);

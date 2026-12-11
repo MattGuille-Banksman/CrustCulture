@@ -3,6 +3,7 @@
 # when the SITE_RECAPTCHA_KEY and SITE_RECAPTCHA_SECRET settings exist in Netlify.
 # Without them the site deploys as normal and the forms rely on the honeypot only.
 set -e
+cd public
 if [ -n "$SITE_RECAPTCHA_KEY" ] && [ -n "$SITE_RECAPTCHA_SECRET" ]; then
   sed -i "s/__RECAPTCHA_SITE_KEY__/$SITE_RECAPTCHA_KEY/g" assets/site.js
   for f in book-us/index.html contact/index.html; do

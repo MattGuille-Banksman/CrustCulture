@@ -1,0 +1,126 @@
+# Decap CMS settings for the Crust Culture website.
+# Log in at https://crustculture.uk/admin with a GitHub account that can edit the
+# MattGuille-Banksman/CrustCulture repository. Saving publishes straight to the live site.
+
+backend:
+  name: github
+  repo: MattGuille-Banksman/CrustCulture
+  branch: main
+  base_url: https://api.netlify.com
+  site_domain: crustculture.uk
+  commit_messages:
+    create: "Add {{collection}} \"{{slug}}\" (via admin)"
+    update: "Update {{collection}} \"{{slug}}\" (via admin)"
+    delete: "Delete {{collection}} \"{{slug}}\" (via admin)"
+    uploadMedia: "Upload \"{{path}}\" (via admin)"
+    deleteMedia: "Delete \"{{path}}\" (via admin)"
+
+site_url: https://crustculture.uk
+display_url: https://crustculture.uk
+logo_url: https://crustculture.uk/logo-h.svg
+locale: en
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    description: Each post gets its own page and appears on the blog page, the home page (newest three) and in the sitemap.
+    folder: content/posts
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    summary: "{{title}}  ({{date}})"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: Drafts, field: draft, pattern: true }
+    preview_path: "blog/{{slug}}/"
+    fields:
+      - { name: title, label: Title, widget: string, hint: "This becomes the page heading and the web address." }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "Newest posts show first." }
+      - { name: category, label: Category, widget: string, default: "News", hint: "Short label above the title, for example Pub nights or Events." }
+      - { name: image, label: Main photo, widget: image, hint: "Landscape photos work best. Use a photo you own." }
+      - { name: summary, label: Summary, widget: text, hint: "One or two sentences. Shown on the post cards and used as the Google description, so aim for about 150 characters." }
+      - { name: body, label: Post, widget: markdown, buttons: [bold, italic, link, heading-three, bulleted-list, numbered-list], editor_components: [image], modes: [rich_text], hint: "Add links to the menu (/menu/) or booking page (/book-us/) where they fit." }
+      - { name: draft, label: Save as draft (hidden from the site), widget: boolean, default: false, required: false }
+
+  - name: menu
+    label: Menu
+    files:
+      - name: menu
+        label: Menu
+        file: content/menu.json
+        description: Shows on the menu page, and the pizzas and extras also show on the home page.
+        fields:
+          - { name: specials_note, label: Specials text, widget: text }
+          - name: pizzas
+            label: Pizzas
+            label_singular: pizza
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: description, label: Description, widget: text, required: false }
+              - { name: tags, label: Labels, widget: select, multiple: true, required: false, options: [Vegetarian, New, Spicy] }
+          - name: extras
+            label: Extras
+            label_singular: extra
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+          - { name: allergens, label: Allergens note, widget: text }
+
+  - name: reviews
+    label: Google reviews
+    files:
+      - name: reviews
+        label: Google reviews
+        file: content/reviews.json
+        description: The reviews section on the home page only appears once at least one review is added. Copy reviews word for word from the Google Business Profile.
+        fields:
+          - { name: google_reviews_link, label: Link to all Google reviews, widget: string }
+          - name: reviews
+            label: Reviews
+            label_singular: review
+            widget: list
+            required: false
+            summary: "{{fields.name}}: {{fields.stars}} stars"
+            fields:
+              - { name: name, label: Reviewer first name, widget: string }
+              - { name: stars, label: Stars, widget: number, value_type: int, min: 1, max: 5, default: 5 }
+              - { name: text, label: Review, widget: text }
+
+  - name: pages
+    label: Page text
+    files:
+      - name: home
+        label: Home page
+        file: content/home.json
+        fields:
+          - { name: hero_line1, label: Headline (first part), widget: string }
+          - { name: hero_line2, label: Headline (yellow part), widget: string }
+          - { name: hero_text, label: Text under the headline, widget: text }
+          - { name: intro_text, label: "\"We turn up. We fire up.\" text", widget: text }
+      - name: about
+        label: About page
+        file: content/about.json
+        fields:
+          - { name: story, label: My story, widget: markdown, buttons: [bold, italic, link], editor_components: [], modes: [rich_text] }
+      - name: book
+        label: Book us page
+        file: content/book-us.json
+        fields:
+          - { name: intro, label: Text under the heading, widget: text }
+          - { name: bring, label: What we bring, widget: list, field: { name: item, label: Item, widget: string } }
+          - { name: need, label: What we need, widget: list, field: { name: item, label: Item, widget: string } }
+          - { name: deposit, label: Deposit note, widget: text }
+      - name: contact
+        label: Contact page
+        file: content/contact.json
+        fields:
+          - { name: intro, label: Text under the heading, widget: text, hint: "Links can be written as [link text](/book-us/)." }

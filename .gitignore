@@ -2,3 +2,5 @@
 Thumbs.db
 .netlify/
 node_modules/
+# Built site (made by build.py on every deploy)
+public/

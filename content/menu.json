@@ -1,0 +1,50 @@
+{
+  "specials_note": "Our specials are what make us stand out. They rotate all the time, so check the specials board on the night to see what we're cooking.",
+  "pizzas": [
+    {
+      "name": "Margherita",
+      "description": "Neapolitan dough, tomato sauce, mozzarella, fresh basil and extra virgin olive oil. Our take on an Italian classic.",
+      "tags": []
+    },
+    {
+      "name": "Properoni",
+      "description": "Margherita plus pepperoni, TD's hot honey and fresh basil.",
+      "tags": []
+    },
+    {
+      "name": "Goat",
+      "description": "Margherita plus mozzarella, pecorino, creamy goats cheese, mushrooms and honeyed onion relish.",
+      "tags": []
+    },
+    {
+      "name": "Ham and Shroom",
+      "description": "Margherita plus prosciutto di Parma, mushrooms, pecorino and fresh basil.",
+      "tags": []
+    },
+    {
+      "name": "Diavola",
+      "description": "Margherita plus pepperoni, spicy nduja salami, sweet and spicy red jalapeños and fresh basil.",
+      "tags": [
+        "Spicy"
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "Garlic and herb dip"
+    },
+    {
+      "name": "Red onion"
+    },
+    {
+      "name": "Mushrooms"
+    },
+    {
+      "name": "Jalapeños"
+    },
+    {
+      "name": "Hot honey drizzle"
+    }
+  ],
+  "allergens": "please be aware that our food may contain or come into contact with common allergens, such as dairy, eggs, soybeans, tree nuts, peanuts, fish, shellfish or wheat. Speak to the team before you order and we'll talk you through the ingredients."
+}

@@ -1,0 +1,28 @@
+  <div class="phead"><div class="bg" style="background-image:url(/img/oven.jpg);background-position:center 70%"></div><div class="wrap"><h1 class="cap">Let's get you<br>in the diary.</h1><p>{{intro}}</p></div></div>
+  <section class="band"><div class="wrap"><div class="formwrap">
+    <div>
+      <form id="form-book" data-form="booking" novalidate name="booking" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-recaptcha="pending">
+        <input type="hidden" name="form-name" value="booking">
+        <p class="hp" aria-hidden="true"><label>Leave this empty if you are human <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label class="f" for="b-name">Your name<input id="b-name" name="name" required autocomplete="name"></label>
+        <label class="f" for="b-email">Email<input id="b-email" name="email" type="email" required autocomplete="email"></label>
+        <label class="f" for="b-phone">Phone<input id="b-phone" name="phone" type="tel" autocomplete="tel"></label>
+        <label class="f" for="b-type">Type of event<select id="b-type" name="type" required><option value="">Please choose</option><option>Pub night</option><option>Private party</option><option>Wedding</option><option>Work or corporate event</option><option>Festival or market</option><option>Something else</option></select></label>
+        <label class="f" for="b-date">Event date<input id="b-date" name="date" type="date" required></label>
+        <label class="f" for="b-guests">Rough number of guests<input id="b-guests" name="guests" type="number" min="1" inputmode="numeric"></label>
+        <label class="f full" for="b-venue">Venue name and postcode<input id="b-venue" name="venue" required></label>
+        <label class="f full" for="b-msg">Anything else we should know?<textarea id="b-msg" name="message" placeholder="Timings, outdoor space, access for the van, dietary needs"></textarea></label>
+        <div class="full cap-slot" hidden></div>
+        <div class="full"><button class="btn" type="submit">Send enquiry <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+        <p class="full fnote">We'll only use your details to reply to you and manage your booking. Read our <a href="/privacy/">privacy policy</a>.</p>
+      </form>
+      <div class="done" id="done-booking" hidden tabindex="-1"></div>
+    </div>
+    <aside>
+      <div><h3>What we bring</h3><ul>{{bring}}</ul></div>
+      <div><h3>What we need</h3><ul>{{need}}</ul></div>
+      <p style="border:2px solid var(--mus);padding:16px 18px;color:var(--cream);font-size:.98rem">{{deposit}}</p>
+      <div class="inl"><h3>Before you book</h3><p>See <a href="/blog/how-to-book-pizza-for-your-event/">what to tell us when you book</a>, have a look at <a href="/menu/">the menu</a>, or if you run a pub, read <a href="/blog/pizza-pop-up-for-pubs/">why a pizza pop up works for pubs</a>.</p></div>
+      <div class="det" style="margin-top:auto"><b>Prefer to talk?</b><span>07908 147711</span></div>
+    </aside>
+  </div></div></section>

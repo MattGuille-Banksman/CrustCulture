@@ -1,0 +1,25 @@
+{
+ "@context": "https://schema.org",
+ "@type": "FoodEstablishment",
+ "name": "Crust Culture",
+ "servesCuisine": "Pizza",
+ "description": "Independent stonebaked pizza pop up from Huddersfield. Hand stretched dough baked on stone for pubs, parties, weddings and events across Yorkshire.",
+ "telephone": "+447908147711",
+ "email": "crustculture@outlook.com",
+ "areaServed": "Yorkshire",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Huddersfield",
+  "addressRegion": "West Yorkshire",
+  "addressCountry": "GB"
+ },
+ "sameAs": [
+  "https://www.instagram.com/crustculture2023/",
+  "https://www.facebook.com/p/crust-culture-ltd-61556945038327/"
+ ],
+ "url": "https://crustculture.uk/",
+ "image": "https://crustculture.uk/og-image.jpg",
+ "logo": "https://crustculture.uk/apple-touch-icon.png",
+ "legalName": "Crust Culture Ltd",
+ "foundingDate": "2023"
+}
