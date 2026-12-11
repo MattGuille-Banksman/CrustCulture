@@ -2,7 +2,7 @@
 
 The website for Crust Culture, stonebaked pizza pop up, Huddersfield.
 
-It is a plain static site: one `index.html` plus images. There is nothing to install and no monthly software to pay for. Netlify hosts it and handles the booking and contact forms.
+It is a plain static site: one HTML file per page, a shared stylesheet and script, plus images. There is nothing to install and no monthly software to pay for. Netlify hosts it and handles the booking and contact forms.
 
 ## Going live tonight (about 20 minutes)
 
@@ -59,17 +59,20 @@ All billing sits in Tom's Netlify account. The free plan is enough to start. Kee
 ## Making changes later
 Edit files in the repo (on GitHub directly, or push from a computer). Every change to `main` redeploys the site automatically within a minute. Nothing else to do.
 
-Common edits, all in `index.html`:
+Where to make common edits:
 
-| What | Search for |
+| What | File |
 | --- | --- |
-| Menu items and extras | `const MENU` |
-| Specials wording | `Our specials are` |
-| Blog posts | `const POSTS` |
-| Google reviews | `const REVIEWS` |
-| Phone number | `07908` |
+| Menu | `menu/index.html` (and the short list on the home page, `index.html`) |
+| Blog posts | `blog/<post name>/index.html`, plus the post cards on `blog/index.html` and `index.html` |
+| Google reviews | `assets/site.js`, search for `const REVIEWS` |
+| Styles | `assets/site.css` |
+| Privacy and cookies | `privacy/index.html`, `cookies/index.html` |
+| Cookie banner | paste its code where every page says `<!-- COOKIE BANNER` |
 
-**Reviews:** the reviews section stays hidden until real reviews are added. Find `REVIEWS` in `index.html`, replace the placeholder with real quotes from Tom's Google Business Profile (name, star rating and text), commit, and the section appears on its own.
+New blog post: copy one of the folders in `blog/`, rename it, change the title, description, canonical link and text, then add it to `sitemap.xml` and link to it from `blog/index.html`.
+
+**Reviews:** the reviews section stays hidden until real reviews are added. Find `REVIEWS` in `assets/site.js`, replace the placeholder with real quotes from Tom's Google Business Profile (name, star rating and text), commit, and the section appears on its own.
 
 ## Before announcing the site
 - [ ] Confirm `crustculture@outlook.com` is the right inbox
@@ -81,12 +84,15 @@ Common edits, all in `index.html`:
 ## What is in here
 | File | What it does |
 | --- | --- |
-| `index.html` | The whole site (home, menu, book us, blog, about, contact, privacy) |
+| `index.html` | Home page |
+| `menu/`, `book-us/`, `about/`, `blog/`, `contact/`, `privacy/`, `cookies/` | One folder per page, each with its own `index.html` |
+| `blog/<post>/` | One folder per blog post |
+| `assets/site.css`, `assets/site.js` | Shared styles and script for every page |
 | `404.html` | Shown for any page that does not exist |
 | `netlify.toml` | Netlify settings: deploy script, image caching, security headers |
 | `netlify-build.sh` | Runs on each deploy and switches on reCAPTCHA once the keys are in Netlify |
 | `img/` | Photos and the hero video |
 | `logo-h.svg`, `logo.svg` | Header and footer logos |
 | `favicon.ico`, `favicon-48.png`, `apple-touch-icon.png` | Browser and phone icons |
-| `og-image.jpg` | The preview image shown when the link is shared on WhatsApp, Facebook and so on |
-| `robots.txt` | Lets search engines in |
+| `og-image.jpg` | The preview image shown when the link is shared |
+| `sitemap.xml`, `robots.txt` | Help search engines find every page |

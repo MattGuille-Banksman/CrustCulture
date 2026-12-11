@@ -4,10 +4,10 @@
 # Without them the site deploys as normal and the forms rely on the honeypot only.
 set -e
 if [ -n "$SITE_RECAPTCHA_KEY" ] && [ -n "$SITE_RECAPTCHA_SECRET" ]; then
-  sed -i \
-    -e "s/__RECAPTCHA_SITE_KEY__/$SITE_RECAPTCHA_KEY/g" \
-    -e 's/data-recaptcha="pending"/data-netlify-recaptcha="true"/g' \
-    index.html
+  sed -i "s/__RECAPTCHA_SITE_KEY__/$SITE_RECAPTCHA_KEY/g" assets/site.js
+  for f in book-us/index.html contact/index.html; do
+    sed -i 's/data-recaptcha="pending"/data-netlify-recaptcha="true"/g' "$f"
+  done
   echo "reCAPTCHA switched on for the booking and contact forms."
 else
   echo "reCAPTCHA keys not set in Netlify yet, so forms use the honeypot only. See README."
