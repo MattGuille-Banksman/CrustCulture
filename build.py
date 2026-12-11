@@ -22,7 +22,7 @@ OG_IMG = SITE + '/og-image.jpg'
 OG_ALT = 'Crust Culture stonebaked pizza logo over hands topping a pizza'
 ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>'
 STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>'
-STATIC = ['img', 'assets', 'admin', '404.html', 'favicon.ico', 'favicon-48.png', 'apple-touch-icon.png',
+STATIC = ['img', 'assets', 'admin', '404.html', 'favicon.ico', 'favicon-48.png', 'favicon-96.png', 'favicon-192.png', 'apple-touch-icon.png',
           'logo-h.svg', 'logo.svg', 'og-image.jpg', 'robots.txt']
 
 esc = lambda s: html.escape(str(s or ''), quote=False).replace('"', '&quot;')
@@ -140,8 +140,10 @@ def head(title, desc, path, lds=(), extra='', og_type='website', image=None):
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
 <meta name="theme-color" content="#140B09">
-<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/favicon-48.png" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Crust Culture">
@@ -175,6 +177,9 @@ def page(path, nav, title, desc, body, lds=(), extra='', og_type='website'):
     if nav:
         h = h.replace(f'data-nav="{nav}">', f'data-nav="{nav}" aria-current="page">', 1)
     doc = head(title, desc, path, lds, extra, og_type) + h + '<main>\n' + body + '\n</main>\n\n' + footer + '\n<script src="/assets/site.js" defer></script>\n</body>\n</html>\n'
+    # Put a space between a label and its value (for example "Call or text" and the number), so search
+    # engines read them as separate words. Browsers lay these out on separate lines either way.
+    doc = re.sub(r'</(b|small|strong)><(span|b|small)([ >])', r'</\1> <\2\3', doc)
     f = os.path.join(OUT, path.strip('/'), 'index.html') if path != '/' else os.path.join(OUT, 'index.html')
     os.makedirs(os.path.dirname(f), exist_ok=True)
     open(f, 'w', encoding='utf-8').write(doc)
