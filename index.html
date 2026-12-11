@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Crust Culture | Stonebaked Pizza Pop Up, Huddersfield</title>
-<meta name="description" content="Crust Culture: independent stonebaked pizza pop up from Huddersfield. Hand stretched dough, baked on stone to order at pubs, parties, weddings and events across Yorkshire and beyond.">
+<meta name="description" content="Independent stonebaked pizza pop up from Huddersfield. Hand stretched dough baked on stone for pubs, parties, weddings and events across Yorkshire.">
 <meta name="theme-color" content="#140B09">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-48.png" sizes="48x48">
@@ -12,16 +12,26 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Crust Culture">
 <meta property="og:title" content="Crust Culture | Stonebaked Pizza Pop Up, Huddersfield">
-<meta property="og:description" content="Crust Culture: independent stonebaked pizza pop up from Huddersfield. Hand stretched dough, baked on stone to order at pubs, parties, weddings and events across Yorkshire and beyond.">
+<meta property="og:description" content="Independent stonebaked pizza pop up from Huddersfield. Hand stretched dough baked on stone for pubs, parties, weddings and events across Yorkshire.">
 <link rel="canonical" href="https://crustculture.uk/">
 <meta property="og:url" content="https://crustculture.uk/">
+<meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://crustculture.uk/og-image.jpg">
+<meta property="og:image:secure_url" content="https://crustculture.uk/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crust Culture stonebaked pizza logo over hands topping a pizza">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Crust Culture | Stonebaked Pizza Pop Up, Huddersfield">
+<meta name="twitter:description" content="Independent stonebaked pizza pop up from Huddersfield. Hand stretched dough baked on stone for pubs, parties, weddings and events across Yorkshire.">
+<meta name="twitter:image" content="https://crustculture.uk/og-image.jpg">
+<meta name="twitter:image:alt" content="Crust Culture stonebaked pizza logo over hands topping a pizza">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Alfa+Slab+One&family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Crust Culture","servesCuisine":"Pizza","description":"Crust Culture: independent stonebaked pizza pop up from Huddersfield. Hand stretched dough, baked on stone to order at pubs, parties, weddings and events across Yorkshire and beyond.","telephone":"+447908147711","email":"crustculture@outlook.com","areaServed":"Yorkshire","address":{"@type":"PostalAddress","addressLocality":"Huddersfield","addressRegion":"West Yorkshire","addressCountry":"GB"},"sameAs":["https://www.instagram.com/crustculture2023/","https://www.facebook.com/p/crust-culture-ltd-61556945038327/"]}
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Crust Culture","servesCuisine":"Pizza","description":"Independent stonebaked pizza pop up from Huddersfield. Hand stretched dough baked on stone for pubs, parties, weddings and events across Yorkshire.","telephone":"+447908147711","email":"crustculture@outlook.com","areaServed":"Yorkshire","address":{"@type":"PostalAddress","addressLocality":"Huddersfield","addressRegion":"West Yorkshire","addressCountry":"GB"},"sameAs":["https://www.instagram.com/crustculture2023/","https://www.facebook.com/p/crust-culture-ltd-61556945038327/"],"url":"https://crustculture.uk/","image":"https://crustculture.uk/og-image.jpg","logo":"https://crustculture.uk/apple-touch-icon.png","legalName":"Crust Culture Ltd","foundingDate":"2023"}
 </script>
 <style>
 /* base reset */
@@ -742,6 +752,17 @@ document.querySelectorAll('[data-posts]').forEach(el => {
 });
 
 const PAGES = ['home','menu','book-us','blog','about','contact','privacy'];
+/* Tab title and description for each section. Keep descriptions under about 155 characters so Google shows them in full. */
+const META = {
+  'home':    ['Crust Culture | Stonebaked Pizza Pop Up, Huddersfield', 'Independent stonebaked pizza pop up from Huddersfield. Hand stretched dough baked on stone for pubs, parties, weddings and events across Yorkshire.'],
+  'menu':    ['Menu | Crust Culture Stonebaked Pizza', 'Our stonebaked pizza menu, from the classics to the specials that make us stand out. Hand stretched dough, baked on stone to order.'],
+  'book-us': ['Book Us | Pizza for Pubs, Parties and Weddings | Crust Culture', 'Book the Crust Culture pizza pop up for your pub, party, wedding or event in Huddersfield, Yorkshire and beyond. Tell us your date and we will be in touch.'],
+  'blog':    ['Blog | Crust Culture', 'Tips and stories from the Crust Culture pizza pop up: pizza nights for pubs, how to book pizza for your event and why stone baking makes a better pizza.'],
+  'about':   ['About Us | Crust Culture', 'Meet Crust Culture, the independent stonebaked pizza pop up started in Huddersfield in 2023. Proper dough, proper heat, proper pizza.'],
+  'contact': ['Contact | Crust Culture', 'Get in touch with Crust Culture. Call or text 07908 147711, email crustculture@outlook.com or send us a message about your event.'],
+  'privacy': ['Privacy Policy | Crust Culture', 'How Crust Culture Ltd collects, uses and protects your personal information when you contact us or book our pizza pop up.']
+};
+const metaDesc = document.querySelector('meta[name="description"]');
 const hdr = document.getElementById('hdr');
 const setSolid = () => hdr.classList.toggle('solid', window.scrollY > 40);
 function show(){
@@ -757,6 +778,8 @@ function show(){
   document.querySelectorAll('[data-page]').forEach(el => { el.hidden = el.dataset.page !== page; });
   const navKey = post ? 'blog' : h;
   document.querySelectorAll('[data-nav]').forEach(a => a.dataset.nav === navKey ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  const [t, d] = post ? [post.title + ' | Crust Culture', post.blurb] : META[h];
+  document.title = t; metaDesc.setAttribute('content', d);
   closeMenu(); window.scrollTo(0, 0); setSolid();
 }
 const mnav = document.getElementById('mnav'), burger = document.getElementById('burger');
