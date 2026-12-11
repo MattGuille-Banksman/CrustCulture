@@ -1,4 +1,50 @@
 {
   "google_reviews_link": "https://share.google/X55xjKmPpVLw1BhaC",
-  "reviews": []
+  "reviews": [
+    {
+      "stars": 5,
+      "name": "Abigail Garner",
+      "text": "Tom was an absolute professional, clean n tidy the only way I could tell he had been with his pizza oven was the delicious smell of artisan pizza crust beautiful 10/10 would definitely recommend"
+    },
+    {
+      "stars": 5,
+      "name": "Ian Dunn",
+      "text": "Every time I experience one of Tom's pizzas it's a joy. My wife and I usually have a different pizza each and share. They really are the best we've had. Add to that the fact that you can usually have a pint at the same time and what's not to like? If you get the chance go and try. You won't be disappointed."
+    },
+    {
+      "stars": 5,
+      "name": "Sally Jennings",
+      "text": "Totally amazing pizzas, totally amazing service. Tom made the guests at mine and Ali’s 60th party at the weekend extremely happy. So many of our guests said they were the best pizzas they’d ever had!\nTom is such a lovely guy; smiley, professional, talented, punctual, polite.\nPerfect."
+    },
+    {
+      "stars": 5,
+      "name": "Nicola Berry",
+      "text": "Tom came to our end of season cricket presentation. DELICIOUS pizza's & great service. Everyone appreciated the buzzer system so there was no need to hang around & wait for your pizza to be ready. Would highly recommend 👌"
+    },
+    {
+      "stars": 5,
+      "name": "Annalise Ford",
+      "text": "The most delicious pizza around, I’ve been to many crust culture pop ups and every time the pizza has been 10/10. I think it’ll be a struggle to find a better pizza 🍕😋"
+    },
+    {
+      "stars": 5,
+      "name": "David Stead",
+      "text": "I'm not really a pizza fan but when it comes to these pizza's from crust culture I could eat them all the time, best pizza I've ever had, I take my hat off to the chef"
+    },
+    {
+      "stars": 5,
+      "name": "Pauline Ogden",
+      "text": "Delicious pizzas, expertly made. A variety of tasty toppings....some traditional, others a little more 'exotic' - all scrumptious."
+    },
+    {
+      "stars": 5,
+      "text": "Pizzas are done properly here hand made dough really makes the difference, Neapolitan style done right 5 stars!!",
+      "name": "Nick Ashbee"
+    },
+    {
+      "stars": 5,
+      "name": "Jessica Mandell",
+      "text": "nice halloween special"
+    }
+  ]
 }
